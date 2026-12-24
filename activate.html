@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OWN SOFT Activation</title>
+<title>OWN SOFT Pro Activation</title>
 <style>
   body { background:#0f172a; color:#f8fafc; font-family:sans-serif; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; text-align:center; }
-  .card { background:#1e293b; border:1px solid #38bdf8; border-radius:10px; padding:24px; max-width:360px; }
-  .btn { display:inline-block; margin-top:14px; background:#16a34a; color:#fff; text-decoration:none; padding:10px 20px; border-radius:6px; font-weight:bold; }
+  .card { background:#1e293b; border:1px solid #38bdf8; border-radius:10px; padding:26px; max-width:360px; }
+  p { color:#94a3b8; font-size:14px; line-height:1.5; }
+  .btn { display:inline-block; margin-top:14px; background:#16a34a; color:#fff; text-decoration:none; padding:11px 22px; border-radius:6px; font-weight:bold; }
 </style>
 </head>
 <body>
 <div class="card">
   <h3>OWN SOFT Pro Activation</h3>
-  <p>Opening WhatsApp...</p>
+  <p>Click <b>Open WhatsApp</b> in the prompt above, or use the button below to continue on WhatsApp Web.</p>
   <a id="waLink" class="btn" href="#">Open WhatsApp</a>
 </div>
 <script>
@@ -21,10 +22,9 @@
   const hw = new URLSearchParams(location.search).get("id") || "UNKNOWN";
   const msg = encodeURIComponent(`*Hello OWN SOFT,*\nI would like to activate Internet Speed Meter Pro.\nMy Hardware ID: *${hw}*`);
   const desk = `whatsapp://send?phone=${num}&text=${msg}`;
-  const web = `https://wa.me{num}?text=${msg}`;
+  const web = "https://wa.me" + num + "?text=" + msg;
   document.getElementById("waLink").href = web;
   location.href = desk;
-  setTimeout(() => { location.href = web; }, 1500);
 </script>
 </body>
 </html>
