@@ -1,0 +1,3 @@
+1.0
+https://github.com/ownsoft-labs/ownsoft-labs.github.io/releases/download/v1.0/OWNSOFT_Internet_Speed_Meter_Pro_Setup.exe
+Initial Release with Real-time Speed Graph, Daily Data Limit Alerts & Built-in Speed Test.
