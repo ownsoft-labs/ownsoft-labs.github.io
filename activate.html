@@ -1,77 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OWN SOFT • Redirecting to WhatsApp...</title>
-    <style>
-        body {
-            background-color: #0f172a;
-            color: #f8fafc;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
-        }
-        .card {
-            background: #1e293b;
-            border: 1px solid #38bdf8;
-            border-radius: 12px;
-            padding: 30px;
-            max-width: 400px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-        }
-        h2 { color: #38bdf8; margin-top: 0; }
-        p { color: #cbd5e1; font-size: 14px; }
-        .btn {
-            display: inline-block;
-            margin-top: 15px;
-            background: #16a34a;
-            color: white;
-            text-decoration: none;
-            padding: 12px 24px;
-            border-radius: 8px;
-            font-weight: bold;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OWN SOFT Activation</title>
+<style>
+  body { background:#0f172a; color:#f8fafc; font-family:sans-serif; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; text-align:center; }
+  .card { background:#1e293b; border:1px solid #38bdf8; border-radius:10px; padding:24px; max-width:360px; }
+  .btn { display:inline-block; margin-top:14px; background:#16a34a; color:#fff; text-decoration:none; padding:10px 20px; border-radius:6px; font-weight:bold; }
+</style>
 </head>
 <body>
-    <div class="card">
-        <h2>OWN SOFT Pro Activation</h2>
-        <p>Opening WhatsApp to send your Hardware ID...</p>
-        <a id="waLink" class="btn" href="#">Open WhatsApp Manually</a>
-    </div>
-
-    <script>
-        // =========================================================================
-        // നിങ്ങളുടെ WhatsApp നമ്പർ ഇവിടെ മാറ്റിയാൽ മതി (സോഫ്റ്റ്‌വെയർ മാറ്റേണ്ടതില്ല!)
-        // Update your WhatsApp number here anytime without rebuilding the software!
-        // =========================================================================
-        const SUPPORT_WHATSAPP = "919846656175";
-
-        // സോഫ്റ്റ്‌വെയറിൽ നിന്ന് വരുന്ന Hardware ID എടുക്കുന്നു
-        const urlParams = new URLSearchParams(window.location.search);
-        const machineId = urlParams.get('id') || 'NOT-PROVIDED';
-
-        // ബോൾഡ് മെസ്സേജ് തയ്യാറാക്കുന്നു
-        const message = `*Hello OWN SOFT,*\nI would like to activate Internet Speed Meter Pro.\nMy Hardware ID: *${machineId}*`;
-        const encodedMsg = encodeURIComponent(message);
-
-        // Windows WhatsApp ആപ്പ് തുറക്കാനുള്ള ലിങ്ക് & വെബ് ലിങ്ക്
-        const appUrl = `whatsapp://send?phone=${SUPPORT_WHATSAPP}&text=${encodedMsg}`;
-        const webUrl = `https://wa.me{SUPPORT_WHATSAPP}?text=${encodedMsg}`;
-
-        document.getElementById('waLink').href = webUrl;
-
-        // ആദ്യം Windows WhatsApp ആപ്പ് തുറക്കാൻ ശ്രമിക്കുന്നു, 1.5 സെക്കൻഡിന് ശേഷം വെബ് ലിങ്ക്
-        window.location.href = appUrl;
-        setTimeout(() => {
-            window.location.href = webUrl;
-        }, 1500);
-    </script>
+<div class="card">
+  <h3>OWN SOFT Pro Activation</h3>
+  <p>Opening WhatsApp...</p>
+  <a id="waLink" class="btn" href="#">Open WhatsApp</a>
+</div>
+<script>
+  const num = "919846656175";
+  const hw = new URLSearchParams(location.search).get("id") || "UNKNOWN";
+  const msg = encodeURIComponent(`*Hello OWN SOFT,*\nI would like to activate Internet Speed Meter Pro.\nMy Hardware ID: *${hw}*`);
+  const desk = `whatsapp://send?phone=${num}&text=${msg}`;
+  const web = `https://wa.me{num}?text=${msg}`;
+  document.getElementById("waLink").href = web;
+  location.href = desk;
+  setTimeout(() => { location.href = web; }, 1500);
+</script>
 </body>
 </html>
