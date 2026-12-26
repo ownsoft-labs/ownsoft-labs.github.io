@@ -21,15 +21,18 @@ nav a:hover{color:var(--em)}
 .btn{padding:12px 24px;border-radius:10px;font-weight:700;font-size:.92rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
 .btn:hover{transform:translateY(-2px)}
 .btn-em{background:var(--em);color:#042f2e}
+.btn-sky{background:var(--sky);color:#0f172a;font-weight:800}
 .btn-amb{background:rgba(245,158,11,0.16);color:#fbbf24;border:1px solid rgba(251,191,36,0.35)}
 .btn-wa{background:rgba(22,163,74,0.18);color:#4ade80;border:1px solid rgba(74,222,128,0.35)}
 .btn-out{background:var(--card);color:var(--txt);border:1px solid var(--bdr)}
-.sec{padding:50px 6%;max-width:1180px;margin:0 auto}
+.sec{padding:55px 6%;max-width:1180px;margin:0 auto}
 .sec-t{text-align:center;margin-bottom:38px}
-.sec-t h2{font-size:1.9rem;margin-bottom:6px}
+.sec-t h2{font-size:1.95rem;margin-bottom:8px}
 .sec-t p{color:var(--mut)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--bdr);border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.card-pop{background:linear-gradient(180deg,#152847 0%,#111c33 100%);border:2px solid var(--sky);position:relative;box-shadow:0 15px 35px rgba(56,189,248,0.15)}
+.pop-badge{position:absolute;top:-13px;right:20px;background:var(--sky);color:#0f172a;font-size:.72rem;font-weight:800;padding:4px 14px;border-radius:20px;letter-spacing:.5px}
 .tag{font-size:.75rem;font-weight:700;text-transform:uppercase;color:var(--sky);margin-bottom:6px}
 .card h3{font-size:1.3rem;margin-bottom:8px}
 .card p{color:var(--mut);font-size:.9rem;margin-bottom:16px}
@@ -38,17 +41,25 @@ nav a:hover{color:var(--em)}
 .feat li::before{content:"✓ ";color:var(--em);font-weight:800}
 .acts{display:flex;flex-direction:column;gap:10px}
 .acts .btn{width:100%;padding:11px 16px;font-size:.88rem}
-.guide{background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);border-radius:16px;padding:24px;margin-top:20px}
+.price-box{margin:12px 0 20px}
+.old-price{font-size:1.1rem;color:#64748b;text-decoration:line-through;margin-right:8px}
+.new-price{font-size:2.3rem;font-weight:800;color:#ffffff}
+.save-txt{display:block;font-size:.82rem;font-weight:700;color:var(--em);margin-top:2px}
+.launch-pill{display:inline-block;background:rgba(245,158,11,0.14);border:1px solid rgba(251,191,36,0.4);color:#fbbf24;padding:6px 16px;border-radius:50px;font-size:.8rem;font-weight:700;margin-bottom:14px}
+.trust-note{text-align:center;color:var(--mut);font-size:.88rem;margin-top:28px}
+.guide{background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);border-radius:16px;padding:24px;margin-top:10px}
 .guide h3{color:var(--amb);margin-bottom:8px}
 .guide p{color:#cbd5e1;font-size:.92rem}
 footer{border-top:1px solid var(--bdr);text-align:center;padding:30px 6%;color:var(--mut);font-size:.88rem;margin-top:30px}
 </style>
 </head>
 <body>
+
 <header>
   <div class="brand">⚡ OWN <span>SOFT</span></div>
   <nav>
     <a href="#products">Software</a>
+    <a href="#pricing">Pricing</a>
     <a href="#install-guide">Installation Guide</a>
     <a href="#contact">Support</a>
   </nav>
@@ -60,31 +71,32 @@ footer{border-top:1px solid var(--bdr);text-align:center;padding:30px 6%;color:v
   <p>High-performance utilities, regional language typing engines, and custom institutional management software.</p>
   <div class="hero-btns">
     <a href="#products" class="btn btn-em">🚀 Explore Software</a>
-    <a href="https://wa.me." target="_blank" class="btn btn-out">💬 Chat on WhatsApp</a>
+    <a href="#pricing" class="btn btn-amb">🔥 Launch Offer (₹499)</a>
+    <a href="https://wa.me/919846656175" target="_blank" class="btn btn-out">💬 Chat on WhatsApp</a>
   </div>
 </section>
 
 <section id="products" class="sec">
   <div class="sec-t">
     <h2>Our Featured Software</h2>
-    <p>Explore our desktop utilities or connect with us on WhatsApp for pricing &amp; early access.</p>
+    <p>Explore our desktop utilities or connect with us on WhatsApp for instant license activation.</p>
   </div>
   <div class="grid">
     <div class="card">
       <div>
-        <div class="tag">Network Utility • v1.0</div>
+        <div class="tag">Network Utility • v2.0 Pro</div>
         <h3>OWN SOFT Internet Speed Meter Pro</h3>
-        <p>Real-time floating &amp; taskbar network speed monitor with 30-day data usage analytics.</p>
+        <p>Real-time floating, taskbar &amp; side-edge speed monitor with Command Center dashboard and 30-day analytics.</p>
         <ul class="feat">
-          <li>Live Download &amp; Upload Speed in Taskbar</li>
+          <li>4 Display Modes (Floating Pill, Taskbar, Edge Dock, Tray)</li>
           <li>Daily Data Limit Alerts (85% &amp; 100% Warnings)</li>
-          <li>30-Day Data Usage Charts &amp; Backup/Restore</li>
-          <li>3 Glass Themes &amp; 30-Day Free Trial</li>
+          <li>Built-in Speed Test &amp; Active App Data Monitor</li>
+          <li>30-Day Data Usage Charts, CSV Export &amp; 7-Day Free Trial</li>
         </ul>
       </div>
       <div class="acts">
-        <a href="https://wa.me." target="_blank" class="btn btn-amb">⏳ Launching Soon • Notify Me on WhatsApp</a>
-        <a href="https://wa.me." target="_blank" class="btn btn-wa">🔑 Request Pro Key &amp; Pricing (WhatsApp)</a>
+        <a href="#pricing" class="btn btn-em">🔥 View Launch Offer (₹499 Lifetime)</a>
+        <a href="https://wa.me/919846656175?text=Hi%20OWN%20SOFT,%20please%20send%20the%20installer%20link%20for%20Internet%20Speed%20Meter%20Pro." target="_blank" class="btn btn-wa">⬇️ Get Free Trial / Installer via WhatsApp</a>
       </div>
     </div>
 
@@ -101,7 +113,7 @@ footer{border-top:1px solid var(--bdr);text-align:center;padding:30px 6%;color:v
         </ul>
       </div>
       <div class="acts">
-        <a href="https://wa.me." target="_blank" class="btn btn-wa">💬 Request Installer via WhatsApp</a>
+        <a href="https://wa.me/919846656175?text=Hi%20OWN%20SOFT,%20I%20would%20like%20to%20request%20the%20OWN%20SOFT%20Malayalam%20Keyboard%20installer." target="_blank" class="btn btn-wa">💬 Request Installer via WhatsApp</a>
       </div>
     </div>
 
@@ -118,10 +130,94 @@ footer{border-top:1px solid var(--bdr);text-align:center;padding:30px 6%;color:v
         </ul>
       </div>
       <div class="acts">
-        <a href="https://wa.me." target="_blank" class="btn btn-wa">💬 Book a Demo via WhatsApp</a>
+        <a href="https://wa.me/919846656175?text=Hi%20OWN%20SOFT,%20I%20would%20like%20to%20book%20a%20demo%20for%20OWN%20SOFT%20MFMS." target="_blank" class="btn btn-wa">💬 Book a Demo via WhatsApp</a>
       </div>
     </div>
   </div>
+</section>
+
+<section id="pricing" class="sec">
+  <div class="sec-t">
+    <div class="launch-pill">🔥 LIMITED LAUNCH OFFER — STRICTLY FOR FIRST 100 CUSTOMERS ONLY</div>
+    <h2>Internet Speed Meter Pro — Lifetime Pricing</h2>
+    <p>One-time payment. No monthly subscriptions, no hidden fees. Free lifetime v2.x updates included.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div>
+        <div class="tag">Personal Pro • 1 PC</div>
+        <h3>Single PC License</h3>
+        <p>Ideal for personal laptops &amp; home Windows desktops.</p>
+        <div class="price-box">
+          <span class="old-price">₹1,299</span>
+          <span class="new-price">₹499</span>
+          <span class="save-txt">Save ₹800 (62% OFF) • Lifetime License</span>
+        </div>
+        <ul class="feat">
+          <li>1 Windows PC (Windows 10 / 11)</li>
+          <li>All 4 Display Modes &amp; 3 Glass Themes</li>
+          <li>Command Center &amp; Live Process Monitor</li>
+          <li>Built-in Speed Test &amp; 30-Day CSV Export</li>
+          <li>Free Lifetime v2.x Updates</li>
+        </ul>
+      </div>
+      <div class="acts">
+        <a href="https://wa.me/919846656175?text=Hi%20OWN%20SOFT,%20I%20want%20to%20buy%20Internet%20Speed%20Meter%20Pro%20-%201%20PC%20Launch%20Offer%20(Rs.499)." target="_blank" class="btn btn-em">🔑 Get 1 PC License — ₹499</a>
+      </div>
+    </div>
+
+    <div class="card card-pop">
+      <div class="pop-badge">⭐ MOST POPULAR</div>
+      <div>
+        <div class="tag" style="color:var(--em)">Family &amp; Office • 3 PCs</div>
+        <h3>3 PCs Multi-Device Pack</h3>
+        <p>Best value for multiple laptops, home &amp; small offices.</p>
+        <div class="price-box">
+          <span class="old-price">₹2,999</span>
+          <span class="new-price" style="color:var(--sky)">₹999</span>
+          <span class="save-txt">Only ₹333 / PC • Save ₹2,000 (Lifetime)</span>
+        </div>
+        <ul class="feat">
+          <li><strong>3 Separate Windows PCs</strong></li>
+          <li>All 4 Display Modes &amp; 3 Pro Themes</li>
+          <li>Daily Data Limit &amp; Overage Alerts</li>
+          <li>Priority WhatsApp Support</li>
+          <li>Free Lifetime v2.x Updates</li>
+        </ul>
+      </div>
+      <div class="acts">
+        <a href="https://wa.me/919846656175?text=Hi%20OWN%20SOFT,%20I%20want%20to%20buy%20Internet%20Speed%20Meter%20Pro%20-%203%20PCs%20Pack%20(Rs.999)." target="_blank" class="btn btn-sky">⭐ Get 3 PCs Pack — ₹999</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="tag" style="color:var(--amb)">Business Pack • 5 PCs</div>
+        <h3>5 PCs Commercial Pack</h3>
+        <p>Designed for offices, shops, cafés &amp; institutions.</p>
+        <div class="price-box">
+          <span class="old-price">₹4,999</span>
+          <span class="new-price">₹1,499</span>
+          <span class="save-txt">Only ₹299 / PC • Save ₹3,500 (Lifetime)</span>
+        </div>
+        <ul class="feat">
+          <li><strong>5 Separate Windows PCs</strong></li>
+          <li>Full Command Center &amp; Network Tools</li>
+          <li>Excel / CSV Bandwidth Reports</li>
+          <li>Dedicated Setup Assistance</li>
+          <li>Free Lifetime v2.x Updates</li>
+        </ul>
+      </div>
+      <div class="acts">
+        <a href="https://wa.me/919846656175?text=Hi%20OWN%20SOFT,%20I%20want%20to%20buy%20Internet%20Speed%20Meter%20Pro%20-%205%20PCs%20Commercial%20Pack%20(Rs.1499)." target="_blank" class="btn btn-out" style="border-color:var(--sky);color:var(--sky)">🏢 Get 5 PCs Pack — ₹1,499</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="trust-note">
+    🔒 Instant License Key Delivery via WhatsApp / Email after UPI or Razorpay payment • Includes 7-Day Free Trial.
+  </p>
 </section>
 
 <section id="install-guide" class="sec">
@@ -132,8 +228,9 @@ footer{border-top:1px solid var(--bdr);text-align:center;padding:30px 6%;color:v
 </section>
 
 <footer id="contact">
-  <p style="margin-bottom:8px;">Need help with installation or license activation? Contact us on <a href="https://wa.me" target="_blank" style="color:var(--em);font-weight:700;text-decoration:none;">WhatsApp (+91 98466 56175)</a></p>
+  <p style="margin-bottom:8px;">Need help with installation or license activation? Contact us on <a href="https://wa.me/919846656175" target="_blank" style="color:var(--em);font-weight:700;text-decoration:none;">WhatsApp (+91 98466 56175)</a></p>
   <p>© 2026 OWN SOFT. All Rights Reserved.</p>
 </footer>
+
 </body>
 </html>
